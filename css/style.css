@@ -1,0 +1,1329 @@
+/* Padrão de Computador */
+
+
+@media  (max-width:4096px){
+    a{
+        text-decoration: none;
+        cursor: pointer;
+            
+    }
+     .Confimar{
+        margin-top: 15px;
+        background-color: rgba(84, 164, 4, 0.863);
+        cursor: pointer;
+    }
+    .Cancelar{
+        margin-top: 15px;
+        background-color: rgba(199, 48, 6, 0.863);
+        cursor: pointer;
+            
+    }
+
+
+
+
+    .Imagem img{
+        height: 300px;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+    .Imagem .iconeImgem{
+        height: 50px;
+        width: 13%;
+        margin-top: 2%;
+    }
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Começa S1 Parte index ######################################################################################################################*/
+        /* Começa S1*/
+        .S1{
+
+            background-color:rgba(132, 131, 131, 0.884);
+
+        }
+
+
+        .DIV1s1 img{
+            border-radius: 100px;
+            height: 60px;
+            width: 60px;
+            margin-left: 10px;
+        }
+        .DIV1s1 h1{
+            font-size: 25px;
+            color: black;
+            margin-top: 15px;
+            margin-left: 15px;
+        }
+        .DIV1s1{
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background-color: rgba(127, 255, 212, 0);
+        }
+
+         .DIV2s1{
+            margin-bottom: 20px;
+        }
+        .DIV2s1 div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            height: 30px;
+
+
+        }
+
+
+
+        .casa1 .casa1div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            overflow-y:auto;
+            overflow-x: hidden;
+            height: 30px;
+
+        }
+        .casa1 .casa1divIMG{
+            border: 2px solid white ;
+            height: 30px;
+
+        }
+        .casa1 img{
+            width: 24px;
+            height: 24px;
+        }
+
+
+
+        /*Terminaa S1*/
+
+
+
+
+
+
+
+        /* Começa S2*/
+        .S2{
+
+            background-color:rgb(107, 106, 106) ;
+
+        }
+        .s2 h1{
+            font-size: 30px;
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .s2 h2{
+            font-size: 15px;
+            color: rgba(117, 117, 117, 0.904);
+        }
+
+        .S2 input{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+        }
+        .S2 select{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+            
+        }
+
+
+       
+
+        /* ermina S2*/
+
+       
+
+
+
+
+
+
+
+
+        /* Começa S3*/
+        .S3{
+
+            background-color: black;
+
+        }
+
+        .S3 .destaque{
+            width: 120px;
+            height: 120px;
+        }
+        .S3 .img1{
+            width: 84px;
+            height: 84px;
+        
+        }
+        .S3 .img2{
+            width: 84px;
+            height: 84px;
+            margin-top: 10px;
+        }
+
+        .S3 .ACR{
+            width: 84px;
+            height: 84px;
+            margin-top: 20px;
+            margin-bottom: 200px;
+        }
+
+         /*Terminaa S3*/
+     /*Terminaa Parte index ######################################################################################################################*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* Começa S1 Parte HTMl ######################################################################################################################*/
+        /* Começa S1*/
+        .HTMLS1{
+
+            background-color:#f2622ee8;
+
+        }
+
+
+        .DIV1s1 img{
+            border-radius: 100px;
+            height: 60px;
+            width: 60px;
+            margin-left: 10px;
+        }
+        .DIV1s1 h1{
+            font-size: 25px;
+            color: black;
+            margin-top: 15px;
+            margin-left: 15px;
+        }
+        .DIV1s1{
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background-color: rgba(127, 255, 212, 0);
+        }
+
+         .DIV2s1{
+            margin-bottom: 20px;
+        }
+        .DIV2s1 div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            height: 30px;
+
+
+        }
+
+
+
+        .casa1 .casa1div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            overflow-y:auto;
+            overflow-x: hidden;
+            height: 30px;
+
+        }
+        .casa1 .casa1divIMG{
+            border: 2px solid white ;
+            height: 30px;
+
+        }
+        .casa1 img{
+            width: 24px;
+            height: 24px;
+        }
+        /*Terminaa S1*/
+
+
+
+
+
+
+
+        /* Começa S2*/
+        .HTMLS2{
+
+            background-color:#ad3a11  ;
+           
+
+        }
+        .HTMLS2 h1{
+            font-size: 30px;
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .HTMLS2 h2{
+            font-size: 15px;
+            color: rgba(117, 117, 117, 0.904);
+        }
+
+        .HTMLS2 input{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+        }
+        .HTMLS2 select{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+            
+        }
+
+        /*Terminaa S2*/
+
+
+
+
+
+
+
+
+        /* Começa S3*/
+        .HTMLS3{
+
+            background-color: black;
+
+        }
+
+        .HTMLS3 .destaque{
+            width: 120px;
+            height: 120px;
+        }
+        .HTMLS3 .img1{
+            width: 84px;
+            height: 84px;
+        
+        }
+        .HTMLS3 .img2{
+            width: 84px;
+            height: 84px;
+            margin-top: 10px;
+        }
+
+        .HTMLS3 .ACR{
+            width: 84px;
+            height: 84px;
+            margin-top: 20px;
+            margin-bottom: 200px;
+        }
+
+         /*Terminaa S3*/
+     /*Terminaa Parte HTMl ######################################################################################################################*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     /* Começa S1 Parte CSS ######################################################################################################################*/
+        /* Começa S1*/
+        .CSSS1{
+
+            background-color: #2E6FF2;
+
+        }
+
+
+        .DIV1s1 img{
+            border-radius: 100px;
+            height: 60px;
+            width: 60px;
+            margin-left: 10px;
+        }
+        .DIV1s1 h1{
+            font-size: 25px;
+            color: black;
+            margin-top: 15px;
+            margin-left: 15px;
+        }
+        .DIV1s1{
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background-color: rgba(127, 255, 212, 0);
+        }
+
+        .DIV2s1{
+            margin-bottom: 20px;
+        }
+        .DIV2s1 div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            height: 30px;
+
+
+        }
+
+
+
+        .casa1 .casa1div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            overflow-y:auto;
+            overflow-x: hidden;
+            height: 30px;
+
+        }
+        .casa1 .casa1divIMG{
+            border: 2px solid white ;
+            height: 30px;
+
+        }
+        .casa1 img{
+            width: 24px;
+            height: 24px;
+        }
+
+        /*Terminaa S1*/
+
+
+
+
+
+
+
+        /* Começa S2*/
+        .CSSS2{
+
+            background-color: #2552D9;
+            height: 944px;
+
+        }
+
+        .CSSS2 h1{
+            font-size: 30px;
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .CSSS2 h2{
+            font-size: 15px;
+            color: rgba(117, 117, 117, 0.904);
+        }
+
+        .CSSS2 input{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+        }
+        .CSSS2 select{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+            
+        }
+
+
+
+        
+        /*Terminaa S2*/
+
+
+
+
+
+
+
+
+        /* Começa S3*/
+        .CSSS3{
+
+            background-color: black;
+
+        }
+
+        .CSSS3 .destaque{
+            width: 120px;
+            height: 120px;
+        }
+        .CSSS3 .img1{
+            width: 84px;
+            height: 84px;
+        
+        }
+        .CSSS3 .img2{
+            width: 84px;
+            height: 84px;
+            margin-top: 10px;
+        }
+
+        .CSSS3 .ACR{
+            width: 84px;
+            height: 84px;
+            margin-top: 20px;
+            margin-bottom: 200px;
+        }
+
+         /*Terminaa S3*/
+     /*Terminaa Parte CSS ######################################################################################################################*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     /* Começa S1 Parte javascript ######################################################################################################################*/
+        /* Começa S1*/
+        .JAVAS1{
+
+            background-color:#F2BF27;
+
+        }
+
+
+        .DIV1s1 img{
+            border-radius: 100px;
+            height: 60px;
+            width: 60px;
+            margin-left: 10px;
+        }
+        .DIV1s1 h1{
+            font-size: 25px;
+            color: black;
+            margin-top: 15px;
+            margin-left: 15px;
+        }
+        .DIV1s1{
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background-color: rgba(127, 255, 212, 0);
+        }
+
+         .DIV2s1{
+            margin-bottom: 20px;
+        }
+        .DIV2s1 div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            height: 30px;
+
+
+        }
+
+
+
+        .casa1 .casa1div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            overflow-y:auto;
+            overflow-x: hidden;
+            height: 30px;
+
+        }
+        .casa1 .casa1divIMG{
+            border: 2px solid white ;
+            height: 30px;
+
+        }
+        .casa1 img{
+            width: 24px;
+            height: 24px;
+        }
+
+        /*Terminaa S1*/
+
+
+
+
+
+
+
+        /* Começa S2*/
+        .JAVAS2{
+
+            background-color: #F2AC29;
+            
+
+        }
+        .JAVAS2 h1{
+            font-size: 30px;
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .JAVAS2 h2{
+            font-size: 15px;
+            color: rgba(117, 117, 117, 0.904);
+        }
+
+        .JAVAS2 input{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+        }
+        .JAVAS2 select{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+            
+        }
+
+
+       
+        /*Terminaa S2*/
+
+
+
+
+
+
+
+
+        /* Começa S3*/
+        .JAVAS3{
+
+            background-color: black;
+
+        }
+
+        .JAVAS3 .destaque{
+            width: 120px;
+            height: 120px;
+        }
+        .JAVAS3 .img1{
+            width: 84px;
+            height: 84px;
+        
+        }
+        .JAVAS3 .img2{
+            width: 84px;
+            height: 84px;
+            margin-top: 10px;
+        }
+
+        .JAVAS3 .ACR{
+            width: 84px;
+            height: 84px;
+            margin-top: 20px;
+            margin-bottom: 200px;
+        }
+
+         /*Terminaa S3*/
+     /*Terminaa Parte javascript ######################################################################################################################*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     /* Começa S1 Parte Python ######################################################################################################################*/
+        /* Começa S1*/
+        .PYS1{
+
+            background-color:#337AA6;
+
+        }
+
+
+        .DIV1s1 img{
+            border-radius: 100px;
+            height: 60px;
+            width: 60px;
+            margin-left: 10px;
+        }
+        .DIV1s1 h1{
+            font-size: 25px;
+            color: black;
+            margin-top: 15px;
+            margin-left: 15px;
+        }
+        .DIV1s1{
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background-color: rgba(127, 255, 212, 0);
+        }
+
+
+         .DIV2s1{
+            margin-bottom: 20px;
+        }
+        .DIV2s1 div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            height: 30px;
+
+
+        }
+
+
+
+        .casa1 .casa1div{
+            border: 2px solid white ;
+            font-size: 1.5em;
+            color: black;
+            overflow-y:auto;
+            overflow-x: hidden;
+            height: 30px;
+
+        }
+        .casa1 .casa1divIMG{
+            border: 2px solid white ;
+            height: 30px;
+
+        }
+        .casa1 img{
+            width: 24px;
+            height: 24px;
+        }
+        /*Terminaa S1*/
+
+
+
+
+
+
+
+        /* Começa S2*/
+        .PYS2{
+
+            background-color: #F2C230;
+        
+
+        }
+        .PYS2 h1{
+            font-size: 30px;
+            color: white;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+        .PYS2 h2{
+            font-size: 15px;
+            color: rgba(117, 117, 117, 0.904);
+        }
+
+        .PYS2 input{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+        }
+        .PYS2 select{
+            width: 90%;
+            height: 25px;
+            font-size: 1em;
+            
+        }
+
+
+
+
+
+
+
+
+       
+
+        /*Terminaa S2*/
+
+
+
+
+
+
+
+
+        /* Começa S3*/
+        .PYS3{
+
+            background-color: black;
+
+        }
+
+        .PYS3 .destaque{
+            width: 120px;
+            height: 120px;
+        }
+        .PYS3 .img1{
+            width: 84px;
+            height: 84px;
+        
+        }
+        .PYS3 .img2{
+            width: 84px;
+            height: 84px;
+            margin-top: 10px;
+        }
+
+        .PYS3 .ACR{
+            width: 84px;
+            height: 84px;
+            margin-top: 20px;
+            margin-bottom: 200px;
+        }
+
+         /*Terminaa S3*/
+     /*Terminaa Parte Python ######################################################################################################################*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     /*3D*/
+        /* Começa Editar*/
+            .Editar{
+               height: 100%;
+               position: fixed;
+               z-index: 2;
+               top: 0;
+               background-color: rgba(255, 255, 255, 0);
+            }
+            .Editar div{
+               background-color: rgba(5, 103, 168, 0.827);
+               width:20% ;
+               height: 520px;
+               margin-left: 28%;
+               margin-top: 250px;
+            }
+
+            .Editar input {
+               width: 80%;
+               height: 35px;
+               color: black;
+               font-size: 20px;
+            }
+            .Editar h1{
+               font-size: 32px;
+               margin-top: 10px;
+               margin-bottom: 10px;
+               color: white;
+            }
+
+            .Editar h2{
+               font-size: 18px;
+               margin-bottom: 10px;
+               margin-top: 10;
+               color: white;
+            }
+            .Confimar{
+               margin-top: 15px;
+               background-color: rgba(84, 164, 4, 0.863);
+            }
+            .Cancelar{
+               margin-top: 15px;
+               background-color: rgba(199, 48, 6, 0.863);
+            
+            }
+        /* Termina Editar*/
+
+
+
+
+        /* Começa Delatar*/
+            .Deletar{
+               height: 100%;
+               position: fixed;
+               z-index: 2;
+               top: 0;
+               background-color: rgba(255, 255, 255, 0);
+            }
+            .Deletar div{
+               background-color: rgba(5, 103, 168, 0.827);
+               width:20% ;
+               height: 520px;
+               margin-left: 28%;
+               margin-top: 250px;
+            }
+
+            .Deletar input {
+               width: 80%;
+               height: 35px;
+               color: black;
+               font-size: 20px;
+            }
+            .Deletar h1{
+               font-size: 32px;
+               margin-top: 10px;
+               margin-bottom: 10px;
+               color: white;
+            }
+
+            .Deletar h2{
+               font-size: 18px;
+               margin-bottom: 10px;
+               margin-top: 10;
+               color: white;
+            }
+            .Confimar{
+               margin-top: 15px;
+               background-color: rgba(84, 164, 4, 0.863);
+            }
+            .Cancelar{
+               margin-top: 15px;
+               background-color: rgba(199, 48, 6, 0.863);
+            
+            }
+        /* Termina Delatar*/
+
+
+
+
+
+         /* Começa Adicionar*/
+            .Adicionar{
+               height: 100%;
+               position: fixed;
+               z-index: 2;
+               top: 0;
+               background-color: rgba(255, 255, 255, 0);
+            }
+            .Adicionar div{
+               background-color:rgba(5, 103, 168, 0.827);
+               width:20% ;
+               height: 520px;
+               margin-left: 28%;
+               margin-top: 250px;
+            }
+
+            .Adicionar input {
+               width: 80%;
+               height: 35px;
+               color: black;
+               font-size: 20px;
+            }
+            .Adicionar h1{
+               font-size: 32px;
+               margin-top: 10px;
+               margin-bottom: 10px;
+               color: white;
+            }
+
+            .Adicionar h2{
+               font-size: 18px;
+               margin-bottom: 10px;
+               margin-top: 10;
+               color: white;
+            }
+            .Confimar{
+               margin-top: 15px;
+               background-color: rgba(84, 164, 4, 0.863);
+            }
+            .Cancelar{
+               margin-top: 15px;
+               background-color: rgba(199, 48, 6, 0.863);
+            
+            }
+        /* Termina Adicionar*/
+
+        /* Começa Menu Usuaio*/
+            .UsuarioMenu{
+                position: fixed;
+                z-index: 2;
+                top: 0;
+                background-color: rgb(185, 184, 184);
+                height: 230px;
+                width: 10%;
+                border-radius: 0px 10px 10px 0px ;
+            }
+
+            .DIV1AD img{
+                border-radius: 100px;
+                height: 34px;
+                width: 34px;
+                margin-left: 10px;
+            }
+            .DIV1AD h1{
+                font-size: 16px;
+                color: black;
+                margin-top: 15px;
+                margin-left: 15px;
+                text-align: left;
+            }
+            .DIV1AD{
+                padding-top: 10px;
+                padding-bottom: 10px;
+                background-color: rgba(127, 255, 212, 0);
+                margin-top: 5px;
+            }
+
+
+            .Voltar{
+                margin-top: 30px;
+                color: black;
+            }
+         /* Termina Menu Usuaio*/
+
+
+
+         /* Começa video*/
+            .Video{
+               height: 100%;
+               position: fixed;
+               z-index: 2;
+               top: 0;
+               background-color: rgba(255, 255, 255, 0);
+            }
+            .Video div{
+               background-color: rgba(5, 103, 168, 0.827);
+               width:20% ;
+               height: 220px;
+               margin-left: 28%;
+               margin-top: 250px;
+              
+            }
+
+            .Video input {
+               width: 80%;
+               height: 35px;
+               color: black;
+               font-size: 20px;
+               
+            }
+            .Video h1{
+               font-size: 32px;
+               margin-top: 10px;
+               margin-bottom: 20px;
+               color: white;
+            }
+
+            .Video h2{
+               font-size: 18px;
+               margin-bottom: 10px;
+               margin-top: 10;
+               color: white;
+            }
+            
+            .Confimar{
+               margin-top: 15px;
+               background-color: rgba(84, 164, 4, 0.863);
+               cursor: pointer;
+            }
+            .Cancelar{
+               margin-top: 15px;
+               background-color: rgba(199, 48, 6, 0.863);
+               cursor: pointer;
+            
+            }
+        /* Termina video*/
+
+
+
+
+        /**/
+
+            .USU{
+               background-color:dimgray;
+               width:20% ;
+               height:550px;
+               margin-left: 28%;
+               margin-top: 250px;
+               position: fixed;
+               z-index: 2;
+               top: 0;
+               left: 0;
+              
+            }
+
+            .USU input {
+               width: 80%;
+               height: 35px;
+               color: black;
+               font-size: 1.5em;
+               
+            }
+            .USU h1{
+               font-size: 32px;
+               margin-top: 10px;
+               margin-bottom: 20px;
+               color: white;
+            }
+
+            .USU h2{
+               font-size: 18px;
+               margin-bottom: 10px;
+               margin-top: 10;
+               color: white;
+            }
+            
+        /**/
+
+
+            
+
+
+
+        body:has(#Editar:target) .Editar{
+            display: block;
+        }
+        body:has(#Deletar:target) .Deletar{
+            display: block;
+        }
+        body:has(#Adicionar:target) .Adicionar{
+            display: block;
+        }
+
+        body:has(#UsuarioMenu:target) .UsuarioMenu{
+            display: block;
+        }
+         body:has(#Fusuario:target) .USU{
+            display: block;
+        }
+
+        body:has(#video:target) .Video{
+            display: block;
+        }
+        
+}
+
+/* ...  */
+
+
+
+
+/* Padrão de Tablet */
+
+@media (max-width:768px){
+    
+}
+
+/* ...  */
+
+
+
+
+/* Padrão de Celular */
+@media (max-width:576px){
+
+}
+
+/* ...  */
+
+
+
